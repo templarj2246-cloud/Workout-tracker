@@ -1,0 +1,20 @@
+{
+  "name": "PureGym Colne Tracker",
+  "short_name": "Workout",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ff6b00",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192/ff6b00/000000?text=PG",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512/ff6b00/000000?text=PG",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
